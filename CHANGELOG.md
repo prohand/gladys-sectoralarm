@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.0.5] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.0.4] - 2026-11-18
 
 ### Changed
@@ -59,7 +63,8 @@ First release.
 - The Disarm button of the dashboard widget never uses the stored code: it asks
   for the code every time.
 
-[Unreleased]: https://github.com/prohand/gladys-sectoralarm/compare/v1.0.4...HEAD
+[Unreleased]: https://github.com/prohand/gladys-sectoralarm/compare/v1.0.5...HEAD
+[1.0.5]: https://github.com/prohand/gladys-sectoralarm/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/prohand/gladys-sectoralarm/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/prohand/gladys-sectoralarm/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/prohand/gladys-sectoralarm/compare/v1.0.1...v1.0.2
